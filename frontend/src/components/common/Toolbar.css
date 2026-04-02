@@ -1,0 +1,141 @@
+.toolbar {
+  height: 52px;
+  background: #fff;
+  border-bottom: 1px solid #e8e8ef;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  gap: 16px;
+  z-index: 50;
+}
+
+.toolbar-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.toolbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.logo-icon {
+  width: 28px;
+  height: 28px;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: #fff;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.logo-text {
+  font-weight: 700;
+  font-size: 15px;
+  color: #1a1a2e;
+}
+
+.toolbar-workflow-name {
+  font-size: 13px;
+  color: #888;
+  padding: 4px 10px;
+  background: #f5f5fa;
+  border-radius: 4px;
+}
+
+.toolbar-center {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.toolbar-btn {
+  padding: 6px 14px;
+  font-size: 13px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fff;
+  color: #555;
+  cursor: pointer;
+  transition: all 0.15s;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.toolbar-btn:hover {
+  border-color: #6366f1;
+  color: #6366f1;
+}
+
+.toolbar-btn.btn-primary {
+  background: #6366f1;
+  color: #fff;
+  border-color: #6366f1;
+}
+
+.toolbar-btn.btn-primary:hover {
+  background: #5558e6;
+}
+
+.toolbar-btn.btn-debug {
+  background: #f59e0b;
+  color: #fff;
+  border-color: #f59e0b;
+}
+
+.toolbar-btn.btn-debug:hover {
+  background: #d97706;
+}
+
+.toolbar-btn.btn-debug.active {
+  background: #d97706;
+  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.3);
+}
+
+.toolbar-btn.btn-publish {
+  background: #22c55e;
+  color: #fff;
+  border-color: #22c55e;
+}
+
+.toolbar-btn.btn-publish:hover {
+  background: #16a34a;
+}
+
+.toolbar-user {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 8px;
+}
+
+.user-avatar {
+  width: 28px;
+  height: 28px;
+  background: #6366f1;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.user-name {
+  font-size: 13px;
+  color: #555;
+}

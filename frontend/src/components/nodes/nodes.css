@@ -1,0 +1,86 @@
+.workflow-node {
+  background: #fff;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 0;
+  min-width: 160px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.workflow-node:hover {
+  border-color: #6366f1;
+  box-shadow: 0 2px 12px rgba(99, 102, 241, 0.15);
+}
+
+.workflow-node.selected {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.2);
+}
+
+.node-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #1a1a2e;
+}
+
+.node-icon {
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.node-label {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.node-body {
+  padding: 0 14px 10px;
+}
+
+.node-meta {
+  font-size: 11px;
+  color: #8b8fa3;
+  background: #f5f5fa;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+/* Node type specific colors */
+.input-node {
+  border-left: 3px solid #22c55e;
+}
+
+.llm-node {
+  border-left: 3px solid #6366f1;
+}
+
+.audio-node {
+  border-left: 3px solid #f59e0b;
+}
+
+.end-node {
+  border-left: 3px solid #ef4444;
+}
+
+/* Handle styles */
+.node-handle {
+  width: 8px;
+  height: 8px;
+  background: #6366f1;
+  border: 2px solid #fff;
+  border-radius: 50%;
+}
+
+.node-handle:hover {
+  width: 10px;
+  height: 10px;
+}

@@ -1,0 +1,53 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: knowagent
+  datasource:
+    url: jdbc:h2:file:./data/knowagent;AUTO_SERVER=TRUE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.H2Dialect
+
+# LLM Provider Configuration
+llm:
+  openai:
+    api-key: ${OPENAI_API_KEY:}
+    base-url: https://api.openai.com/v1
+    default-model: gpt-4o-mini
+  deepseek:
+    api-key: ${DEEPSEEK_API_KEY:}
+    base-url: https://api.deepseek.com/v1
+    default-model: deepseek-chat
+  qwen:
+    api-key: ${QWEN_API_KEY:}
+    base-url: https://dashscope.aliyuncs.com/compatible-mode/v1
+    default-model: qwen-plus
+
+# Audio Provider Configuration
+audio:
+  minimax:
+    api-key: ${MINIMAX_API_KEY:}
+    base-url: https://api.minimax.chat/v1
+    default-voice: male-qn-qingse
+  qwen-tts:
+    api-key: ${QWEN_TTS_API_KEY:}
+    base-url: https://dashscope.aliyuncs.com/api/v1
+    default-voice: aixia
+
+# Audio file storage
+audio-storage:
+  path: ./audio-output
